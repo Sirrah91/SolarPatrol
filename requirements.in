@@ -1,0 +1,15 @@
+astropy
+certifi
+filelock
+matplotlib
+numpy
+opencv_python
+packaging
+pandas
+paramiko
+psutil
+PyInstaller
+scikit-image
+scipy
+sunpy[all]
+tqdm
