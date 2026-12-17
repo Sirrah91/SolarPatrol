@@ -6,7 +6,7 @@ from pathlib import PurePosixPath
 from typing import Any, Callable
 
 
-class SwesnetCredentials():
+class SwesnetCredentials:
     """Manages SWESNET connection settings with dynamic configuration retrieval."""
 
     # Centralized configuration of available settings.
