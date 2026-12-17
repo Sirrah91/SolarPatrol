@@ -5,10 +5,8 @@ from getpass import getpass
 from pathlib import PurePosixPath
 from typing import Any, Callable
 
-from src.core.models import Serializable
 
-
-class SwesnetCredentials(Serializable):
+class SwesnetCredentials():
     """Manages SWESNET connection settings with dynamic configuration retrieval."""
 
     # Centralized configuration of available settings.
@@ -139,6 +137,9 @@ class SwesnetCredentials(Serializable):
             raise ValueError("Wavelength subdirectory cannot be empty!")
 
         return self.archive_root / f"{wl_subdir}{self.dir_suffix}"
+
+    def __str__(self) -> str:
+        return self.__repr__()
 
     def __repr__(self) -> str:
         """Returns a representation with secrets masked."""
