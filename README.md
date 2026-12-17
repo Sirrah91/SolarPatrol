@@ -2,29 +2,27 @@
 
 **Automated selection and processing of solar observations.**
 
-SolarPatrol is a Python application designed to automatically assess, select, and process solar observations based on the observed solar activity.
+SolarPatrol is a Python application designed to automatically assess, select, and process existing solar observations based on the observed solar activity.
 
-Rather than simply selecting observations based on image quality or acquisition time, SolarPatrol considers what is happening on the Sun. It evaluates available observations, identifies the most suitable data, and optionally applies further processing before saving the selected results.
+It analyses observations provided in user-specified data directories, evaluates their scientific usefulness and observational conditions, and identifies the most suitable data for further scientific use. The assessment can take into account various aspects of the observations, including solar activity and atmospheric conditions. Selected observations can optionally undergo additional processing before being saved or transferred to a remote archive.
 
-The application is designed to support observations from different solar instruments and observatories through a modular and extensible architecture.
+SolarPatrol is designed to support observations from multiple instruments and observatories through a modular architecture, allowing instrument-specific functionality to be integrated into a common workflow.
 
 ## Main features
 
-- **Automated observation selection** – Evaluates multiple observations and selects the most scientifically useful ones based on solar conditions.
-- **Solar activity assessment** – Considers the observed solar structures and their evolution when evaluating observations.
-- **Cloud assessment** – Evaluates atmospheric conditions and cloud contamination.
-- **Image processing** – Optionally processes selected observations before saving them.
-- **Multi-instrument support** – Supports instrument-specific configurations and processing workflows.
-- **FITS data management** – Handles astronomical image data and associated metadata.
-- **Remote data transfer** – Optionally uploads selected and processed observations to SWESNET through SFTP.
+- **Automated observation selection** – Evaluates available observations and selects the most scientifically useful ones based on solar conditions and configured criteria.
+- **Solar activity assessment** – Analyses the observed solar features and activity to identify scientifically relevant observations.
+- **Cloud assessment** – Evaluates atmospheric conditions and their potential impact on observation quality.
+- **Image processing** – Provides optional processing of selected observations.
+- **Multi-instrument support** – Uses a modular architecture to accommodate different instruments and observatories.
+- **FITS data management** – Handles astronomical observations in FITS format.
+- **Remote data transfer** – Supports uploading selected and processed observations to the SWESNET archive.
 
-## Workflow
+## General workflow
 
-The typical SolarPatrol workflow consists of the following steps:
-
-1. **Observation collection** – Collect observations from the configured instruments.
-2. **Assessment** – Evaluate the observations, considering solar activity and observational conditions.
-3. **Selection** – Identify the best observations according to the configured selection criteria.
+1. **Input data** – Specify directories containing existing solar observations.
+2. **Assessment** – Evaluate the observations based on solar activity and observational conditions.
+3. **Selection** – Identify the most suitable observations according to the configured selection criteria.
 4. **Processing (optional)** – Apply additional processing to the selected observations.
 5. **Storage** – Save the selected observations and processing results.
 6. **Upload (optional)** – Transfer the resulting data to a remote SWESNET archive.
