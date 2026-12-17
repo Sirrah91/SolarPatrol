@@ -104,7 +104,7 @@ Remote upload functionality can be configured through the following environment 
 | `SWESNET_USERNAME` | Remote account username |
 | `SWESNET_PASSWORD` | Remote account password |
 | `SWESNET_ARCHIVE_ROOT` | Root directory of the remote archive |
-| `SWESNET_DIR_SUFFIX` | Optional suffix appended to the wavelength directory |
+| `SWESNET_DIR_SUFFIX` | Optional suffix appended to the directory |
 
 For example, in Linux:
 
